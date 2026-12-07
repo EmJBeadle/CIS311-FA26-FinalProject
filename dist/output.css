@@ -9,6 +9,7 @@
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
     --color-gray-300: oklch(87.2% 0.01 258.338);
+    --color-black: #000;
     --color-white: #fff;
     --spacing: 0.25rem;
     --text-2xl: 1.5rem;
@@ -24,6 +25,9 @@
     --font-weight-semibold: 600;
     --font-weight-bold: 700;
     --font-weight-extrabold: 800;
+    --radius-2xl: 1rem;
+    --radius-3xl: 1.5rem;
+    --radius-4xl: 2rem;
     --default-transition-duration: 150ms;
     --default-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
     --default-font-family: var(--font-sans);
@@ -205,6 +209,21 @@
   .left-1\/2 {
     left: calc(1 / 2 * 100%);
   }
+  .row-auto {
+    grid-row: auto;
+  }
+  .m-40 {
+    margin: calc(var(--spacing) * 40);
+  }
+  .m-50 {
+    margin: calc(var(--spacing) * 50);
+  }
+  .m-60 {
+    margin: calc(var(--spacing) * 60);
+  }
+  .m-80 {
+    margin: calc(var(--spacing) * 80);
+  }
   .mt-\(--header-height\) {
     margin-top: var(--header-height);
   }
@@ -289,6 +308,21 @@
   .items-center {
     align-items: center;
   }
+  .justify-between {
+    justify-content: space-between;
+  }
+  .justify-center {
+    justify-content: center;
+  }
+  .rounded-2xl {
+    border-radius: var(--radius-2xl);
+  }
+  .rounded-3xl {
+    border-radius: var(--radius-3xl);
+  }
+  .rounded-4xl {
+    border-radius: var(--radius-4xl);
+  }
   .border {
     border-style: var(--tw-border-style);
     border-width: 1px;
@@ -310,6 +344,9 @@
   .bg-purple {
     background-color: var(--color-purple);
   }
+  .bg-white {
+    background-color: var(--color-white);
+  }
   .bg-yellow {
     background-color: var(--color-yellow);
   }
@@ -328,8 +365,14 @@
   .p-5 {
     padding: calc(var(--spacing) * 5);
   }
+  .p-10 {
+    padding: calc(var(--spacing) * 10);
+  }
   .p-15 {
     padding: calc(var(--spacing) * 15);
+  }
+  .p-25 {
+    padding: calc(var(--spacing) * 25);
   }
   .p-30 {
     padding: calc(var(--spacing) * 30);
@@ -392,6 +435,9 @@
   }
   .text-\(--font-heading\) {
     color: var(--font-heading);
+  }
+  .text-black {
+    color: var(--color-black);
   }
   .text-purple {
     color: var(--color-purple);
