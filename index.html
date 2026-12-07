@@ -19,7 +19,7 @@
   <script src="js/main.js" defer></script>
 </head>
 
-<body class>
+<body class="bg-gray-300 text-purple">
   <!-- SVG sprite: each <symbol> is drawn wherever <use href="#icon-..."> appears. -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <symbol id="icon-menu" viewBox="0 0 24 24">
@@ -59,31 +59,106 @@
  
 
   <!-- ===================== HEADER ===================== -->
+  <header class=" fixed inset-0 bg-purple text-white h-(--header-height) flex items-center border-b-white border-b-2 ">
+    <button class="grid size-11 place-items-center text-2xl lg:hidden ">
+      <svg class="stroke-current stoke-2 icon ">
+        <use href="#icon-menu"/>
+      </svg>
+    </button>
+
+    
+
+    <nav class="hidden lg:block ">
+      
+      <a href="#">SNACK'N'WAFFLES</a>
+      <a href="#">STUFFED WAFFLES</a>
+      <a href="#">FOOD SERVICE</a>
+    </nav>
+
+
+    <a class="absolute top-0 w-50 left-1/2 -translate-x-1/2 " href="#">
+      <img src="assets/images/logo.png" alt=""></a>
+
   
+
+
+  </header>
 
   <!-- ===================== MOBILE MENU (native dialog) ===================== -->
 
 
   <main id="main">
     <!-- ===================== HERO ===================== -->
-   
+  
 
-    <!-- ===================== PRODUCT ===================== -->
+    <section class=" mt-(--header-height) bg-hero bg-cover  lg:h-[90vh]">
     
+    <img class="hidden lg:block" src="assets/images/hero-waffle.png" alt="">
+<div class=" pt-40 pb-20">
+    <h2 class="text-white text-6xl font-heading font-bold text-center">WILD BLUEBERRY!</h2>
+    <p class="text-white hidden lg:block">READY TO EAT,</p>
+    <p class="text-white hidden lg:block">ALREADY SWEET!</p>
+  </div>
+    <img class="hidden lg:block" src="assets/images/hero-pack.png" alt="">
+ </section>
+    <!-- ===================== PRODUCT ===================== -->
+    <section class="h-50vh">
+    <img src="assets/images/gallery-1.png" alt="">
+    <img class="hidden" src="assets/images/gallery-2.png" alt="">
+    <img class="hidden" src="assets/images/gallery-3.png" alt="">
+    <img class="hidden" src="assets/images/gallery-4.png" alt="">
+    <img class="hidden" src="assets/images/gallery-5.png" alt="">
 
+    <div class="flex">
+      <img src="assets/images/gallery-1-thumbnail.png" alt="">
+      <img src="assets/images/gallery-2-thumbnail.png" alt="">
+      <img src="assets/images/gallery-3-thumbnail.png" alt="">
+      <img src="assets/images/gallery-4-thumbnail.png" alt="">
+      <img src="assets/images/gallery-5-thumbnail.png" alt="">
+    </div>
+    <div class="p-5">
+    <h2 class="text-purple text-4xl font-heading font-bold text-center">Wild Blueberry!</h2>
+    <p>Phenomenal flavor, straight out of the freezer!
+       Snack'n Waffles are ready to eat, already sweet
+        making them the perfect breakfast, lunch and snack,
+       no matter how much else you have on your plate! </p>
+
+      <ul class="list-disc">
+        <li>6 individually wrapped Snack'n Waffles per box</li>
+        <li>42% less sugar than waffles with syrup </li>
+        <li>5g of protein</li>
+        <li>Made in a nut free facility</li>
+        <li>No artificial flavors, preservatives or colors added</li>
+        <li>No high fructose corn syrup</li>
+      </ul>
+ 
+      INGREDIENTS
+      NUTRITON
+    </div>
+ </section>
     <!-- ===================== PARALLAX BANNER ===================== -->
-   
-
+    <section class="h-50vh">
+    <img class="" src="assets/images/lunchbox-banner.png" alt="">
+</section>
 
     <!-- ===================== MORE FLAVORS ===================== -->
- 
-
+    <section class="h-50vh">
+    <h3 class="text-purple text-2xl font-semibold font-heading text-center">MORE FLAVORS TO LOVE</h3>
+      <a href="#"> <img src="assets/images/flavor-buttery-maple-box.png" alt=""></a>
+      <a href="#"> <img src="assets/images/flavor-sweet-cinnamon-box.png" alt=""></a>
+      </section>  
     <!-- ===================== TESTIMONIALS ===================== -->
     
+    <section class="bg-yellow h-50vh">
+
+
+    </section>
+
+
   </main>
 
   <!-- ===================== FOOTER ===================== -->
-  <footer class="">
+  <footer class="bg-purple text-white">
     
 
     <nav aria-label="Footer">
@@ -119,7 +194,7 @@
         </a>
       </li>
       <li>
-        <a class=""" href="https://www.tiktok.com/@snacknwaffles" target="_blank"
+        <a class="" href="https://www.tiktok.com/@snacknwaffles" target="_blank"
           rel="noopener">
           <svg class="icon fill-current" aria-hidden="true">
             <use href="#icon-tiktok" />
