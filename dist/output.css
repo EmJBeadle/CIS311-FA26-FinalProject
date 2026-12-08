@@ -414,6 +414,9 @@
   .max-w-150 {
     max-width: calc(var(--spacing) * 150);
   }
+  .max-w-160 {
+    max-width: calc(var(--spacing) * 160);
+  }
   .max-w-\[50vh\] {
     max-width: 50vh;
   }
