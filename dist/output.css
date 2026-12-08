@@ -335,6 +335,12 @@
   .h-\[90vh\] {
     height: 90vh;
   }
+  .max-h-100 {
+    max-height: calc(var(--spacing) * 100);
+  }
+  .max-h-150 {
+    max-height: calc(var(--spacing) * 150);
+  }
   .max-h-\[40vh\] {
     max-height: 40vh;
   }
