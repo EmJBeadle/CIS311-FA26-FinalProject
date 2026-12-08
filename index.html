@@ -68,11 +68,11 @@
 
     
 
-    <nav class="hidden lg:block ">
+    <nav class="hidden lg:block font-bold ">
       
-      <a href="#">SNACK'N'WAFFLES</a>
-      <a href="#">STUFFED WAFFLES</a>
-      <a href="#">FOOD SERVICE</a>
+      <a class="pl-5 pr-5" href="#">SNACK'N'WAFFLES</a>
+      <a class="pr-5" href="#">STUFFED WAFFLES</a>
+      <a class="pr-5" href="#">FOOD SERVICE</a>
     </nav>
 
 
@@ -91,7 +91,7 @@
     <!-- ===================== HERO ===================== -->
   
 
-    <section class=" mt-(--header-height) bg-hero bg-cover  lg:h-[90vh] flex justify-center">
+    <section class=" mt-(--header-height) bg-hero bg-cover  lg:h-screen flex justify-center max-w-100%">
     
     <img class="hidden lg:block" src="assets/images/hero-waffle.png" alt="">
 <div class=" pt-40 pb-20">
@@ -103,27 +103,64 @@
  </section>
     <!-- ===================== PRODUCT ===================== -->
     <section class="h-50vh">
-    <img src="assets/images/gallery-1.png" alt="">
-    <img class="hidden" src="assets/images/gallery-2.png" alt="">
-    <img class="hidden" src="assets/images/gallery-3.png" alt="">
-    <img class="hidden" src="assets/images/gallery-4.png" alt="">
-    <img class="hidden" src="assets/images/gallery-5.png" alt="">
+    <div class="min-w-0" data-carousel>
+        <ul class="flex snap-x snap-mandatory overflow-x-auto overscroll-x-contain scrollbar-none" data-carousel-track
+          tabindex="0" aria-label="Product photos">
+          <li class="flex-none basis-full snap-center"><img class="aspect-square w-full object-cover"
+              src="assets/images/gallery-1.png" alt="Box of Wild Blueberry Snack'n Waffles" width="800" height="800">
+          </li>
+          <li class="flex-none basis-full snap-center"><img class="aspect-square w-full object-cover"
+              src="assets/images/gallery-2.png" alt="Single wrapped Wild Blueberry waffle" width="800" height="800"
+              loading="lazy"></li>
+          <li class="flex-none basis-full snap-center"><img class="aspect-square w-full object-cover"
+              src="assets/images/gallery-3.jpg" alt="Wrapped waffle packed in a lunch box with fruit" width="800"
+              height="800" loading="lazy"></li>
+          <li class="flex-none basis-full snap-center"><img class="aspect-square w-full object-cover"
+              src="assets/images/gallery-4.jpg" alt="Box of waffles on a kitchen counter" width="800" height="800"
+              loading="lazy"></li>
+          <li class="flex-none basis-full snap-center"><img class="aspect-square w-full object-cover"
+              src="assets/images/gallery-5.jpg" alt="Wild Blueberry waffles falling through the air" width="800"
+              height="800" loading="lazy"></li>
+        </ul>
 
-    <div class="flex">
-      <img src="assets/images/gallery-1-thumbnail.png" alt="">
-      <img src="assets/images/gallery-2-thumbnail.png" alt="">
-      <img src="assets/images/gallery-3-thumbnail.png" alt="">
-      <img src="assets/images/gallery-4-thumbnail.png" alt="">
-      <img src="assets/images/gallery-5-thumbnail.png" alt="">
-    </div>
+        <!-- Desktop: thumbnails -->
+        <ul class="mt-1.5 hidden grid-cols-5 gap-1.5 md:grid">
+          <li><button
+              class="block w-full outline-3 -outline-offset-3 outline-transparent transition-[outline-color] duration-200 focus-visible:outline-purple-dark aria-current:outline-focus"
+              type="button" data-carousel-go="0" aria-label="Show photo 1"><img
+                class="aspect-square w-full object-cover" src="assets/images/gallery-1-thumb.png" alt="" width="240"
+                height="240"></button></li>
+          <li><button
+              class="block w-full outline-3 -outline-offset-3 outline-transparent transition-[outline-color] duration-200 focus-visible:outline-purple-dark aria-current:outline-focus"
+              type="button" data-carousel-go="1" aria-label="Show photo 2"><img
+                class="aspect-square w-full object-cover" src="assets/images/gallery-2-thumb.png" alt="" width="240"
+                height="240"></button></li>
+          <li><button
+              class="block w-full outline-3 -outline-offset-3 outline-transparent transition-[outline-color] duration-200 focus-visible:outline-purple-dark aria-current:outline-focus"
+              type="button" data-carousel-go="2" aria-label="Show photo 3"><img
+                class="aspect-square w-full object-cover" src="assets/images/gallery-3-thumb.jpg" alt="" width="240"
+                height="240"></button></li>
+          <li><button
+              class="block w-full outline-3 -outline-offset-3 outline-transparent transition-[outline-color] duration-200 focus-visible:outline-purple-dark aria-current:outline-focus"
+              type="button" data-carousel-go="3" aria-label="Show photo 4"><img
+                class="aspect-square w-full object-cover" src="assets/images/gallery-4-thumb.jpg" alt="" width="240"
+                height="240"></button></li>
+          <li><button
+              class="block w-full outline-3 -outline-offset-3 outline-transparent transition-[outline-color] duration-200 focus-visible:outline-purple-dark aria-current:outline-focus"
+              type="button" data-carousel-go="4" aria-label="Show photo 5"><img
+                class="aspect-square w-full object-cover" src="assets/images/gallery-5-thumb.jpg" alt="" width="240"
+                height="240"></button></li>
+        </ul>
+</div>
+
     <div class="p-15">
     <h2 class="text-purple text-4xl font-heading font-bold text-center">Wild Blueberry!</h2>
-    <p>Phenomenal flavor, straight out of the freezer!
+    <p class="text-black">Phenomenal flavor, straight out of the freezer!
        Snack'n Waffles are ready to eat, already sweet
         making them the perfect breakfast, lunch and snack,
        no matter how much else you have on your plate! </p>
 
-      <ul class="list-disc">
+      <ul class="list-disc text-black">
         <li>6 individually wrapped Snack'n Waffles per box</li>
         <li>42% less sugar than waffles with syrup </li>
         <li>5g of protein</li>
@@ -154,10 +191,10 @@
        
       </div>
       <div>
-        <div class="bg-white text-black rounded-4xl p-10 m-60">
-        <p class="flex text-purple">★★★★★</p>
+        <div class="bg-white text-black rounded-4xl  mx-auto p-10 m-60">
+        <p class="flex text-purple font-bold text-3xl">★★★★★</p>
         <p>"I had the wild blueberry at my friends house and love them"</p>
-        <p>JULIA, NC</p> 
+        <p class="font-bold">JULIA, NC</p> 
       </div>
       
       </div>
