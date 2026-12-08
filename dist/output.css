@@ -22,6 +22,10 @@
     --text-5xl--line-height: 1;
     --text-6xl: 3.75rem;
     --text-6xl--line-height: 1;
+    --text-7xl: 4.5rem;
+    --text-7xl--line-height: 1;
+    --text-8xl: 6rem;
+    --text-8xl--line-height: 1;
     --font-weight-semibold: 600;
     --font-weight-bold: 700;
     --font-weight-extrabold: 800;
@@ -37,6 +41,7 @@
     --color-yellow: #ffc72c;
     --color-focus: #4a90e2;
     --font-heading: 'Asap', sans-serif;
+    --font-script: 'Just Another Hand', cursive;
     --background-image-hero: url('../assets/images/hero-bg.jpg'),
     linear-gradient(var(--color-purple) 70%, var(--color-white) 70%);
   }
@@ -303,6 +308,24 @@
   .h-\[90vh\] {
     height: 90vh;
   }
+  .max-h-\[40vh\] {
+    max-height: 40vh;
+  }
+  .max-h-\[50vh\] {
+    max-height: 50vh;
+  }
+  .max-h-\[60vh\] {
+    max-height: 60vh;
+  }
+  .max-h-\[65vh\] {
+    max-height: 65vh;
+  }
+  .max-h-\[70vh\] {
+    max-height: 70vh;
+  }
+  .max-h-\[75vh\] {
+    max-height: 75vh;
+  }
   .w-50 {
     width: calc(var(--spacing) * 50);
   }
@@ -481,6 +504,9 @@
   .font-heading {
     font-family: var(--font-heading);
   }
+  .font-script {
+    font-family: var(--font-script);
+  }
   .text-2xl {
     font-size: var(--text-2xl);
     line-height: var(--tw-leading, var(--text-2xl--line-height));
@@ -500,6 +526,14 @@
   .text-6xl {
     font-size: var(--text-6xl);
     line-height: var(--tw-leading, var(--text-6xl--line-height));
+  }
+  .text-7xl {
+    font-size: var(--text-7xl);
+    line-height: var(--tw-leading, var(--text-7xl--line-height));
+  }
+  .text-8xl {
+    font-size: var(--text-8xl);
+    line-height: var(--tw-leading, var(--text-8xl--line-height));
   }
   .font-bold {
     --tw-font-weight: var(--font-weight-bold);
