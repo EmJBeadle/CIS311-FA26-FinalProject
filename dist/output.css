@@ -9,6 +9,7 @@
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
     --color-gray-300: oklch(87.2% 0.01 258.338);
+    --color-gray-600: oklch(44.6% 0.03 256.802);
     --color-black: #000;
     --color-white: #fff;
     --spacing: 0.25rem;
@@ -276,11 +277,35 @@
   .mt-80 {
     margin-top: calc(var(--spacing) * 80);
   }
+  .mt-81 {
+    margin-top: calc(var(--spacing) * 81);
+  }
+  .mt-82 {
+    margin-top: calc(var(--spacing) * 82);
+  }
+  .mt-83 {
+    margin-top: calc(var(--spacing) * 83);
+  }
+  .mt-85 {
+    margin-top: calc(var(--spacing) * 85);
+  }
   .mt-100 {
     margin-top: calc(var(--spacing) * 100);
   }
   .mb-2 {
     margin-bottom: calc(var(--spacing) * 2);
+  }
+  .ml-105 {
+    margin-left: calc(var(--spacing) * 105);
+  }
+  .ml-110 {
+    margin-left: calc(var(--spacing) * 110);
+  }
+  .ml-130 {
+    margin-left: calc(var(--spacing) * 130);
+  }
+  .ml-150 {
+    margin-left: calc(var(--spacing) * 150);
   }
   .block {
     display: block;
@@ -502,8 +527,14 @@
   .border-b-white {
     border-bottom-color: var(--color-white);
   }
+  .bg-black {
+    background-color: var(--color-black);
+  }
   .bg-gray-300 {
     background-color: var(--color-gray-300);
+  }
+  .bg-gray-600 {
+    background-color: var(--color-gray-600);
   }
   .bg-purple {
     background-color: var(--color-purple);
@@ -550,6 +581,9 @@
   .p-40 {
     padding: calc(var(--spacing) * 40);
   }
+  .pt-3 {
+    padding-top: calc(var(--spacing) * 3);
+  }
   .pt-5 {
     padding-top: calc(var(--spacing) * 5);
   }
@@ -592,6 +626,9 @@
   .pl-5 {
     padding-left: calc(var(--spacing) * 5);
   }
+  .pl-10 {
+    padding-left: calc(var(--spacing) * 10);
+  }
   .pl-20 {
     padding-left: calc(var(--spacing) * 20);
   }
@@ -600,6 +637,15 @@
   }
   .pl-30 {
     padding-left: calc(var(--spacing) * 30);
+  }
+  .pl-35 {
+    padding-left: calc(var(--spacing) * 35);
+  }
+  .pl-40 {
+    padding-left: calc(var(--spacing) * 40);
+  }
+  .pl-50 {
+    padding-left: calc(var(--spacing) * 50);
   }
   .text-center {
     text-align: center;
