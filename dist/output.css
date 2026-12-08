@@ -218,6 +218,9 @@
   .top-0 {
     top: 0px;
   }
+  .left-0 {
+    left: 0px;
+  }
   .left-1\/2 {
     left: calc(1 / 2 * 100%);
   }
@@ -360,6 +363,9 @@
   }
   .h-\[90vh\] {
     height: 90vh;
+  }
+  .h-full {
+    height: 100%;
   }
   .max-h-20 {
     max-height: calc(var(--spacing) * 20);
