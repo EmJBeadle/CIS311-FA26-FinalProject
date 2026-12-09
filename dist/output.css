@@ -594,6 +594,27 @@
   .pl-50 {
     padding-left: calc(var(--spacing) * 50);
   }
+  .pl-65 {
+    padding-left: calc(var(--spacing) * 65);
+  }
+  .pl-67 {
+    padding-left: calc(var(--spacing) * 67);
+  }
+  .pl-68 {
+    padding-left: calc(var(--spacing) * 68);
+  }
+  .pl-70 {
+    padding-left: calc(var(--spacing) * 70);
+  }
+  .pl-71 {
+    padding-left: calc(var(--spacing) * 71);
+  }
+  .pl-72 {
+    padding-left: calc(var(--spacing) * 72);
+  }
+  .pl-73 {
+    padding-left: calc(var(--spacing) * 73);
+  }
   .pl-80 {
     padding-left: calc(var(--spacing) * 80);
   }
